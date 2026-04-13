@@ -1,0 +1,7 @@
+interface:
+  display_name: "Channel Research"
+  short_description: "Build traceable, scriptable research packets"
+  default_prompt: "Use $channel-research to deepen this topic with source-grounded claims, historical context, scriptable explanations, analogies, and scene hooks."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Episode Builder"
+  short_description: "Turn research into clear, story-led episodes"
+  default_prompt: "Use $channel-episode-building to turn this brief into a low-cognitive-load episode script with analogies, historical scenes, and strong payoff lines."
+
+policy:
+  allow_implicit_invocation: true

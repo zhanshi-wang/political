@@ -1,0 +1,7 @@
+interface:
+  display_name: "Channel Topic Map"
+  short_description: "Find sharp, distribution-ready episode ideas"
+  default_prompt: "Use $channel-topic-brainstorming to propose concrete, easy-to-consume episode ideas with strong misconceptions, China angles, and clip potential."
+
+policy:
+  allow_implicit_invocation: true

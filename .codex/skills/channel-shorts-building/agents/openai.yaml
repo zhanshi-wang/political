@@ -1,0 +1,7 @@
+interface:
+  display_name: "Shorts Builder"
+  short_description: "Spin episodes into scroll-stopping clips"
+  default_prompt: "Use $channel-shorts-building to extract low-cognitive-load, high-retention short scripts from this episode."
+
+policy:
+  allow_implicit_invocation: true
